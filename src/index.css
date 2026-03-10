@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+:root {
+  --brand-bg: #f8fafc; /* slate-50 */
+  --brand-surface: #ffffff;
+  --brand-text: #0f172a; /* slate-900 */
+  --brand-border: #f1f5f9; /* slate-100 */
+  --brand-muted: #475569; /* slate-600 */
+  --brand-accent: #10b981; /* emerald-500 */
+  --brand-accent-soft: #ecfdf5; /* emerald-50 */
+  --brand-accent-muted: #10b98133; /* emerald-500 with opacity */
+}
+
+.dark {
+  --brand-bg: #020617; /* slate-950 */
+  --brand-surface: #0f172a; /* slate-900 */
+  --brand-text: #f8fafc; /* slate-50 */
+  --brand-border: #1e293b; /* slate-800 */
+  --brand-muted: #94a3b8; /* slate-400 */
+  --brand-accent: #10b981;
+  --brand-accent-soft: #064e3b4d; /* emerald-900 with opacity */
+  --brand-accent-muted: #10b98133;
+}
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-bg: var(--brand-bg);
+  --color-brand-surface: var(--brand-surface);
+  --color-brand-text: var(--brand-text);
+  --color-brand-border: var(--brand-border);
+  --color-brand-muted: var(--brand-muted);
+  --color-brand-accent: var(--brand-accent);
+  --color-brand-accent-soft: var(--brand-accent-soft);
+  --color-brand-accent-muted: var(--brand-accent-muted);
+}
+
+body {
+  @apply bg-brand-bg text-brand-text antialiased transition-colors duration-300;
+}
+
+.glass-card {
+  @apply bg-brand-surface/80 backdrop-blur-md border border-brand-border shadow-xl;
+}
